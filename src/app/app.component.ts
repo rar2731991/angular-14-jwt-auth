@@ -24,8 +24,8 @@ export class AppComponent {
     private eventBusService: EventBusService
   ) {}
 
-  ngOnInit(): void {
-    this.isLoggedIn = this.storageService.isLoggedIn();
+  async ngOnInit(): Promise<void> {
+    this.isLoggedIn = await this.storageService.isLoggedIn();
 
     if (this.isLoggedIn) {
       const user = this.storageService.getUser();

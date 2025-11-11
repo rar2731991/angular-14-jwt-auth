@@ -1,10 +1,47 @@
-# Angular 14 JWT Authentication with Web API and HttpOnly Cookie example
+# Angular 14 JWT Authentication with Supabase
 
-Build Angular 14 JWT Authentication & Authorization example with Web Api, HttpOnly Cookie and JWT (including HttpInterceptor, Router & Form Validation).
+Build Angular 14 JWT Authentication & Authorization example with Supabase, JWT tokens and session management (including HttpInterceptor, Router & Form Validation).
+
+## ✨ New: Supabase Integration
+
+This project has been integrated with **Supabase** for authentication and database management!
+
+### Features
+- 🔐 **Supabase Authentication** - Email/password authentication with JWT tokens
+- 👤 **User Management** - Automatic user profile creation and session handling
+- 🛡️ **Role-Based Access Control** - Support for USER, MODERATOR, and ADMIN roles
+- 🔄 **Automatic Token Refresh** - Seamless JWT token management
+- 📦 **Session Storage** - Persistent user sessions across page reloads
+- 🚀 **Ready to Deploy** - Production-ready configuration
+
+### Quick Start with Supabase
+
+1. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+2. **Set up Supabase:**
+   - Create a free account at [supabase.com](https://supabase.com)
+   - Create a new project
+   - Copy your project URL and anon key
+   - Update `src/environments/environment.ts` with your credentials
+
+3. **Run the application:**
+   ```bash
+   npm start
+   ```
+
+For detailed setup instructions, see [SUPABASE_SETUP.md](./SUPABASE_SETUP.md)
+
+---
+
+## Original Features
+
 - JWT Authentication Flow for User Registration (Signup) & User Login
 - Project Structure with HttpInterceptor, Router
 - Way to implement HttpInterceptor
-- How to store JWT token in HttpOnly Cookie
+- How to store JWT tokens and manage sessions
 - Creating Login, Signup Components with Form Validation
 - Angular Components for accessing protected Resources
 - How to add a dynamic Navigation Bar to Angular App
